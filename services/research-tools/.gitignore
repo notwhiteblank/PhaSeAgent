@@ -1,0 +1,6 @@
+.venv/
+.cache/
+.research-tools/
+__pycache__/
+.pytest_cache/
+node_modules/

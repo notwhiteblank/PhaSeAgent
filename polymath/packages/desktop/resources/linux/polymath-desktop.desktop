@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Polymath
+Exec=/opt/Polymath/ai.polymath.desktop %U
+Terminal=false
+Type=Application
+Icon=ai.polymath.desktop
+StartupWMClass=ai.polymath.desktop
+NoDisplay=true
+Comment=Open source AI coding agent
+Categories=Development;

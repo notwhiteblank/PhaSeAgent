@@ -1,0 +1,84 @@
+{
+  // PhaSeAgent 主配置骨架（由 Polymath 底座加载；密钥仅通过环境变量或本机 .env 注入）
+  "default_faculty": "research-coordinator",
+  "sandbox": "default",
+  "faculties_dir": "faculties",
+  "skill_dirs": [
+    "../skills",
+    "../skills/bioSkills"
+  ],
+  "environments_catalog": "environments/catalog.json",
+  "libraries": [
+    "libraries/phasearticle.json"
+  ],
+  "mcp": {
+    "scholar-rag": {
+      "type": "local",
+      "cwd": "{env:PHASEAGENT_APP_DIR}",
+      "command": [
+        "scholar-rag-mcp"
+      ],
+      "environment": {
+        "SCHOLAR_RAG_LEGACY_LIBRARIES": "{env:SCHOLAR_RAG_LEGACY_LIBRARIES}",
+        "SCHOLAR_RAG_LEGACY_CACHE_DIR": "{env:SCHOLAR_RAG_LEGACY_CACHE_DIR}",
+        "SCHOLAR_RAG_LEGACY_EMBEDDING_ADAPTER": "{env:SCHOLAR_RAG_LEGACY_EMBEDDING_ADAPTER}",
+        "SCHOLAR_RAG_DATA_DIR": "{env:SCHOLAR_RAG_DATA_DIR}",
+        "SCHOLAR_RAG_QDRANT_URL": "{env:SCHOLAR_RAG_QDRANT_URL}",
+        "SCHOLAR_RAG_QDRANT_STORAGE_DIR": "{env:SCHOLAR_RAG_QDRANT_STORAGE_DIR}",
+        "SCHOLAR_RAG_QDRANT_BIN": "{env:SCHOLAR_RAG_QDRANT_BIN}",
+        "SCHOLAR_RAG_EMBED_BASE_URL": "{env:SCHOLAR_RAG_EMBED_BASE_URL}",
+        "SCHOLAR_RAG_EMBED_MODEL": "{env:SCHOLAR_RAG_EMBED_MODEL}",
+        "SCHOLAR_RAG_EMBED_API_KEY": "{env:SCHOLAR_RAG_EMBED_API_KEY}",
+        "SCHOLAR_RAG_MINERU_PROVIDER": "{env:SCHOLAR_RAG_MINERU_PROVIDER}",
+        "SCHOLAR_RAG_MINERU_BACKEND": "api",
+        "SCHOLAR_RAG_MINERU_API_URL": "{env:SCHOLAR_RAG_MINERU_API_URL}"
+      },
+      "enabled": true,
+      "timeout": 120000
+    },
+    "pubmed": {
+      "type": "local",
+      "cwd": "{env:PHASEAGENT_APP_DIR}",
+      "command": [
+        "npx",
+        "-y",
+        "@cyanheads/pubmed-mcp-server@2.10.19"
+      ],
+      "environment": {
+        "MCP_TRANSPORT_TYPE": "stdio",
+        "MCP_LOG_LEVEL": "error",
+        "NCBI_API_KEY": "{env:NCBI_API_KEY}"
+      },
+      "enabled": true,
+      "timeout": 120000
+    },
+    "arxiv": {
+      "type": "local",
+      "cwd": "{env:PHASEAGENT_APP_DIR}",
+      "command": [
+        "uvx",
+        "arxiv-mcp-server==0.7.3",
+        "--storage-path",
+        "{env:PHASEAGENT_HOME}/arxiv-papers"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "rcsb-pdb": {
+      "type": "remote",
+      "url": "https://mcp-beta.rcsb.org/mcp",
+      "oauth": false,
+      "enabled": true,
+      "timeout": 60000
+    }
+  },
+  "permission": {
+    "bash": "ask",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "faculty_switch": "deny",
+    "scholar-rag_remove_document": "ask",
+    "scholar-rag_delete_kb": "ask",
+    "task": "allow"
+  }
+}

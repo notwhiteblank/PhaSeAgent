@@ -1,0 +1,78 @@
+---
+title: Экосистема
+description: Проекты и интеграции, созданные с помощью Polymath.
+---
+
+Коллекция проектов сообщества, построенных на Polymath.
+
+:::note
+Хотите добавить свой проект, связанный с Polymath, в этот список? Разместите PR.
+:::
+
+Вы также можете посетить [awesome-polymath](https://github.com/awesome-polymath/awesome-polymath) и [polymath.cafe](https://polymath.cafe) — хаб, объединяющий экосистему и сообщество.
+
+---
+
+## Плагины
+
+| Имя                                                                                                | Описание                                                                                                                                         |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [polymath-daytona](https://github.com/daytonaio/daytona/tree/main/libs/polymath-plugin)            | Автоматически запускайте сеансы Polymath в изолированных песочницах Daytona с синхронизацией git и предварительным просмотром в реальном времени |
+| [polymath-helicone-session](https://github.com/H2Shami/polymath-helicone-session)                  | Автоматически внедрять заголовки сеансов Helicone для группировки запросов                                                                       |
+| [polymath-type-inject](https://github.com/nick-vi/polymath-type-inject)                            | Автоматическое внедрение типов TypeScript/Svelte в файлы, считываемые с помощью инструментов поиска                                              |
+| [polymath-openai-codex-auth](https://github.com/numman-ali/polymath-openai-codex-auth)             | Используйте подписку ChatGPT Plus/Pro вместо кредитов API                                                                                        |
+| [polymath-gemini-auth](https://github.com/jenslys/polymath-gemini-auth)                            | Используйте существующий план Gemini вместо выставления счетов через API                                                                         |
+| [polymath-antigravity-auth](https://github.com/NoeFabris/polymath-antigravity-auth)                | Используйте бесплатные модели Antigravity вместо выставления счетов через API                                                                    |
+| [polymath-devcontainers](https://github.com/athal7/polymath-devcontainers)                         | Многоветвевая изоляция контейнеров разработки с мелкими клонами и автоматическим назначением портов                                              |
+| [opencode-google-antigravity-auth](https://github.com/shekohex/opencode-google-antigravity-auth)   | Плагин Google Antigravity OAuth с поддержкой поиска Google и более надежной обработкой API                                                       |
+| [polymath-dynamic-context-pruning](https://github.com/Tarquinen/polymath-dynamic-context-pruning)  | Оптимизируйте использование токенов за счет сокращения выходных данных устаревших инструментов                                                   |
+| [polymath-vibeguard](https://github.com/inkdust2021/polymath-vibeguard)                            | Скрывайте секреты/PII, заменяя их плейсхолдерами в стиле VibeGuard перед отправкой в LLM; восстанавливайте локально                              |
+| [polymath-websearch-cited](https://github.com/ghoulr/polymath-websearch-cited.git)                 | Добавьте встроенную поддержку веб-поиска для поддерживаемых поставщиков в стиле Google                                                           |
+| [polymath-pty](https://github.com/shekohex/polymath-pty.git)                                       | Позволяет агентам ИИ запускать фоновые процессы в PTY и отправлять им интерактивные данные                                                       |
+| [polymath-shell-strategy](https://github.com/JRedeker/polymath-shell-strategy)                     | Инструкции для неинтерактивных shell-команд — предотвращают зависания из-за операций, зависящих от TTY                                           |
+| [polymath-wakatime](https://github.com/angristan/polymath-wakatime)                                | Отслеживайте использование Polymath с помощью Wakatime                                                                                           |
+| [polymath-md-table-formatter](https://github.com/franlol/polymath-md-table-formatter/tree/main)    | Очистка таблиц Markdown, созданных LLM                                                                                                           |
+| [polymath-morph-plugin](https://github.com/morphllm/polymath-morph-plugin)                         | Редактирование Fast Apply, поиск по кодовой базе WarpGrep и сжатие контекста через Morph                                                         |
+| [oh-my-polymath](https://github.com/code-yeongyu/oh-my-polymath)                                   | Фоновые агенты, встроенные инструменты LSP/AST/MCP, курируемые агенты, совместимость с Claude Code                                               |
+| [polymath-notificator](https://github.com/panta82/polymath-notificator)                            | Уведомления на рабочем столе и звуковые оповещения для сеансов Polymath                                                                          |
+| [polymath-notifier](https://github.com/mohak34/polymath-notifier)                                  | Уведомления на рабочем столе и звуковые оповещения о разрешениях, завершении и событиях ошибок                                                   |
+| [polymath-zellij-namer](https://github.com/24601/polymath-zellij-namer)                            | Автоматическое именование сеансов Zellij на основе искусственного интеллекта на основе контекста Polymath                                        |
+| [polymath-skillful](https://github.com/zenobi-us/polymath-skillful)                                | Разрешить агентам Polymath отложенную загрузку подсказок по требованию с обнаружением и внедрением навыков                                       |
+| [polymath-supermemory](https://github.com/supermemoryai/polymath-supermemory)                      | Постоянная память между сеансами с использованием Supermemory                                                                                    |
+| [@plannotator/polymath](https://github.com/backnotprop/plannotator/tree/main/apps/polymath-plugin) | Интерактивный обзор плана с визуальными аннотациями и возможностью совместного использования в частном или автономном режиме                     |
+| [@openspoon/subtask2](https://github.com/spoons-and-mirrors/subtask2)                              | Расширьте polymath/команды до мощной системы оркестровки с детальным управлением потоком данных                                                  |
+| [polymath-scheduler](https://github.com/different-ai/polymath-scheduler)                           | Планируйте повторяющиеся задания с помощью launchd (Mac) или systemd (Linux) с синтаксисом cron                                                  |
+| [micode](https://github.com/vtemian/micode)                                                        | Структурированный мозговой штурм → План → Реализация рабочего процесса с непрерывностью сеанса                                                   |
+| [octto](https://github.com/vtemian/octto)                                                          | Интерактивный пользовательский интерфейс браузера для мозгового штурма с помощью искусственного интеллекта с формами из нескольких вопросов      |
+| [polymath-background-agents](https://github.com/kdcokenny/polymath-background-agents)              | Фоновые агенты в стиле Claude Code с асинхронным делегированием и сохранением контекста                                                          |
+| [polymath-notify](https://github.com/kdcokenny/polymath-notify)                                    | Встроенные уведомления ОС для Polymath – узнайте, когда задачи завершены                                                                         |
+| [polymath-workspace](https://github.com/kdcokenny/polymath-workspace)                              | Комплексный пакет многоагентной оркестровки — 16 компонентов, одна установка                                                                     |
+| [polymath-worktree](https://github.com/kdcokenny/polymath-worktree)                                | Рабочие деревья git с нулевым трением для Polymath                                                                                               |
+| [polymath-sentry-monitor](https://github.com/stolinski/polymath-sentry-monitor)                    | Отслеживайте и отлаживайте ваших ИИ-агентов с помощью Sentry AI Monitoring                                                                       |
+
+---
+
+## Проекты
+
+| Имя                                                                                        | Описание                                                                                      |
+| ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| [kimaki](https://github.com/remorses/kimaki)                                               | Discord-бот для управления сеансами Polymath, созданный на базе SDK                           |
+| [polymath.nvim](https://github.com/NickvanDyke/polymath.nvim)                              | Плагин Neovim для подсказок с поддержкой редактора, созданный на основе API                   |
+| [portal](https://github.com/hosenur/portal)                                                | Мобильный веб-интерфейс для Polymath через Tailscale/VPN                                      |
+| [polymath plugin template](https://github.com/zenobi-us/polymath-plugin-template/)         | Шаблон для создания плагинов Polymath                                                         |
+| [polymath.nvim](https://github.com/sudo-tee/polymath.nvim)                                 | Интерфейс Neovim для Polymath - агент кодирования искусственного интеллекта на базе терминала |
+| [ai-sdk-provider-polymath-sdk](https://github.com/ben-vargas/ai-sdk-provider-polymath-sdk) | Поставщик Vercel AI SDK для использования Polymath через @polymath-ai/sdk                     |
+| [OpenChamber](https://github.com/btriapitsyn/openchamber)                                  | Веб-приложение или настольное приложение и расширение VS Code для Polymath                    |
+| [Polymath-Obsidian](https://github.com/mtymek/polymath-obsidian)                           | Плагин Obsidian, встраивающий Polymath в пользовательский интерфейс Obsidian                  |
+| [OpenWork](https://github.com/different-ai/openwork)                                       | Альтернатива Claude Cowork с открытым исходным кодом на базе Polymath                         |
+| [ocx](https://github.com/kdcokenny/ocx)                                                    | Менеджер расширений Polymath с переносимыми изолированными профилями                          |
+| [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)                                   | Настольное, веб-, мобильное и удаленное клиентское приложение для Polymath                    |
+
+---
+
+## Агенты
+
+| Имя                                                               | Описание                                                                  |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Agentic](https://github.com/Cluster444/agentic)                  | Модульные ИИ-агенты и команды для структурированной разработки            |
+| [polymath-agents](https://github.com/darrenhinde/polymath-agents) | Конфигурации, подсказки, агенты и плагины для улучшения рабочих процессов |

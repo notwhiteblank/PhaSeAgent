@@ -1,0 +1,40 @@
+[
+ {
+  "uniprotAccession": "P04637",
+  "entryId": "AF-P04637-F1",
+  "modelEntityId": "AF-P04637-F1",
+  "latestVersion": 6,
+  "modelCreatedDate": "2025-08-01T00:00:00Z",
+  "globalMetricValue": 75.06,
+  "fractionPlddtVeryLow": 0.298,
+  "fractionPlddtLow": 0.104,
+  "fractionPlddtConfident": 0.071,
+  "fractionPlddtVeryHigh": 0.527,
+  "gene": "TP53",
+  "organismScientificName": "Homo sapiens",
+  "taxId": 9606,
+  "plddtDocUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-confidence_v6.json",
+  "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb",
+  "sequence": "MEEPQSDPSV",
+  "uniprotDescription": "Cellular tumor antigen p53"
+ },
+ {
+  "uniprotAccession": "P04637-9",
+  "entryId": "AF-P04637-9-F1",
+  "modelEntityId": "AF-P04637-9-F1",
+  "latestVersion": 6,
+  "modelCreatedDate": "2025-08-01T00:00:00Z",
+  "globalMetricValue": 82.94,
+  "fractionPlddtVeryLow": 0.201,
+  "fractionPlddtLow": 0.051,
+  "fractionPlddtConfident": 0.033,
+  "fractionPlddtVeryHigh": 0.715,
+  "gene": "TP53",
+  "organismScientificName": "Homo sapiens",
+  "taxId": 9606,
+  "plddtDocUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-9-F1-confidence_v6.json",
+  "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-9-F1-model_v6.pdb",
+  "sequence": "MFCQLAKTCP",
+  "uniprotDescription": "Cellular tumor antigen p53"
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://v2-8-13.turborepo.dev/schema.json",
+  "globalEnv": ["CI", "POLYMATH_DISABLE_SHARE"],
+  "globalPassThroughEnv": ["CI", "POLYMATH_DISABLE_SHARE"],
+  "tasks": {
+    "typecheck": {},
+    "build": {
+      "dependsOn": [],
+      "outputs": ["dist/**"]
+    },
+    "polymath#test": {
+      "dependsOn": ["^build"],
+      "outputs": [],
+      "passThroughEnv": ["*"]
+    },
+    "@polymath-ai/core#test": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "@polymath-ai/app#test": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "@polymath-ai/ui#test": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "@polymath-ai/session-ui#test": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    }
+  }
+}

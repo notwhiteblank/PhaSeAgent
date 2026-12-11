@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "S001",
+  "title": "【示例·合成数据】Example compound X reduces marker Y in a murine model of Z disease",
+  "identifiers": {
+    "doi": "10.0000/example.0001",
+    "pmid": "0000001",
+    "pmcid": "PMC0000001",
+    "arxiv": "0001.00001v1"
+  },
+  "url": "https://example.org/doi/10.0000/example.0001",
+  "source_type": "primary_study",
+  "publication_status": "published",
+  "retrieved_at": "2026-09-30T14:23:00+08:00",
+  "access_tool": "pubmed",
+  "content_status": "full_text",
+  "content_status_basis": "示例：通过 get_document_text 读取 Methods 与 Results 正文章节，outline 与正文一致",
+  "read_scope": [
+    "Abstract",
+    "Methods",
+    "Results 第 1 段",
+    "Figure 2 图注"
+  ],
+  "related_source_ids": [],
+  "library": {
+    "status": "indexed",
+    "content_status": "full_text",
+    "kb": "example-kb",
+    "doc_id": "EXAMPLEDOC0001",
+    "job_id": "EXAMPLEJOB0001"
+  },
+  "evidence": [
+    {
+      "evidence_id": "E001",
+      "statement": "示例：在小鼠 Z 疾病模型中，X 处理组 marker Y 较对照组下降（原文报告的数值与统计见正文）。",
+      "locator": "Results 第 1 段；Figure 2（工具文本分页 page=2，非原文 PDF 页码）",
+      "basis": "full_text",
+      "interpretation": "示例推断：结果提示 X 可能通过 Y 通路起效（需进一步验证）。",
+      "limitations": "示例：仅小鼠模型，样本量小，未做人体研究。",
+      "context": {
+        "object": "示例：小鼠 Z 疾病模型",
+        "design": "示例：处理组与对照组实验",
+        "task_or_intervention": "示例：化合物 X 处理",
+        "comparator": "示例：原文报告的对照组",
+        "outcome": "示例：marker Y 下降",
+        "scope": "示例：仅该实验条件下的小鼠，不能外推人体"
+      }
+    }
+  ],
+  "notes": "【合成示例，不得用于真实报告引用】演示 sources.jsonl 单行来源对象结构与 full_text 证据。related_source_ids 默认空数组；同一研究的不同 DOI/arXiv 版本或期刊版本在此登记关联，关系说明写入本 notes。"
+}

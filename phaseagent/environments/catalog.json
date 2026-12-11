@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "channels": [
+    "conda-forge",
+    "bioconda"
+  ],
+  "tiers": {
+    "core": [
+      "bio-core"
+    ],
+    "llps": [
+      "llps-cpu",
+      "llps-motif"
+    ],
+    "llps-gpu": [
+      "llps-gpu"
+    ],
+    "chem": [
+      "bio-chem"
+    ],
+    "omics": [
+      "bio-scrna",
+      "bio-bulk-r",
+      "bio-gwas-seq",
+      "bio-spatial",
+      "bio-phylo-micro"
+    ],
+    "all": [
+      "llps-cpu",
+      "llps-motif",
+      "llps-gpu",
+      "bio-core",
+      "bio-scrna",
+      "bio-bulk-r",
+      "bio-gwas-seq",
+      "bio-chem",
+      "bio-spatial",
+      "bio-phylo-micro"
+    ]
+  },
+  "environments": {
+    "llps-cpu": {
+      "tier": "llps",
+      "recipe": "recipes/llps-cpu.yaml",
+      "probe": "probes/llps-cpu.py",
+      "runtime": "python",
+      "purpose": "Phase separation CPU toolkit: LocalCIDER, MobiDB-lite IDR, PhaSePred/catGRANULE, FINCHES",
+      "legacy_sources": [
+        "ps-analysis-core",
+        "ps-analysis-idr",
+        "ps-analysis-phasepred",
+        "t7-finches"
+      ]
+    },
+    "llps-motif": {
+      "tier": "llps",
+      "recipe": "recipes/llps-motif.yaml",
+      "probe": "probes/llps-motif.py",
+      "runtime": "python",
+      "purpose": "Isolated Python 3.8 environment for PhaSeMotif classification and motif attribution",
+      "legacy_sources": [
+        "ps-phasemotif-py38-20261029"
+      ]
+    },
+    "llps-gpu": {
+      "tier": "llps-gpu",
+      "recipe": "recipes/llps-gpu.yaml",
+      "probe": "probes/llps-gpu.py",
+      "runtime": "python",
+      "purpose": "GPU-accelerated LLPS modeling: CoDropleT (JAX/AF2) and OpenMM + CALVADOS 2/3 + OpenABC (HPS-Urry/KR, Mpipi, MOFF) coarse-grained MD",
+      "legacy_sources": [
+        "codroplet",
+        "md-openmm-calvados-20261120"
+      ]
+    },
+    "bio-core": {
+      "tier": "core",
+      "recipe": "recipes/bio-core.yaml",
+      "probe": "probes/bio-core.py",
+      "runtime": "python",
+      "purpose": "Public biomedical database APIs, datalake DuckDB/Parquet queries, image/FRAP quantification, ML/survival, and plotting",
+      "legacy_sources": [
+        "research-api",
+        "research-stats",
+        "py-statistics-20261030"
+      ]
+    },
+    "bio-scrna": {
+      "tier": "omics",
+      "recipe": "recipes/bio-scrna.yaml",
+      "probe": "probes/bio-scrna.py",
+      "runtime": "python",
+      "purpose": "Single-cell RNA-seq, immune repertoire, cell typing, pathway/TF activity, and cell-cell communication: Scanpy, Harmony, Scrublet, PyDESeq2, GSEApy, Scirpy, CellTypist, CASSIA, decoupler, LIANA",
+      "legacy_sources": [
+        "single-cell-core",
+        "immune-tools",
+        "cassia"
+      ]
+    },
+    "bio-bulk-r": {
+      "tier": "omics",
+      "recipe": "recipes/bio-bulk-r.yaml",
+      "probe": "probes/bio-bulk-r.py",
+      "runtime": "r",
+      "purpose": "Unified R/Bioconductor pool: DESeq2, edgeR, limma, Seurat, clusterProfiler, WGCNA, fgsea, GSVA, sva, flowCore, org.Hs/Mm.eg.db, ComplexHeatmap, GEOquery, metafor, coloc, susieR",
+      "legacy_sources": [
+        "bio-r",
+        "r-geoquery-20261119",
+        "r-metafor-20261119"
+      ]
+    },
+    "bio-gwas-seq": {
+      "tier": "omics",
+      "recipe": "recipes/bio-gwas-seq.yaml",
+      "probe": "probes/bio-gwas-seq.py",
+      "runtime": "python",
+      "purpose": "Sequencing QC, alignment, CRISPR screens, 3D genome, variant annotation, and GWAS CLI/Python tools: samtools, bcftools, bedtools, plink/plink2, regenie, gatk4, snpEff, MAGeCK, pysam, cooler, bioframe",
+      "legacy_sources": [
+        "genomics-tools",
+        "cli-qc-20261029"
+      ]
+    },
+    "bio-chem": {
+      "tier": "chem",
+      "recipe": "recipes/bio-chem.yaml",
+      "probe": "probes/bio-chem.py",
+      "runtime": "python",
+      "purpose": "Cheminformatics, docking, 3D protein structure, metabolic FBA, and molecular cloning: RDKit, OpenBabel, Vina, Meeko, Biotite, Gemmi, MDAnalysis, COBRApy, primer3-py, pydna",
+      "legacy_sources": [
+        "molecular-design"
+      ]
+    },
+    "bio-spatial": {
+      "tier": "omics",
+      "recipe": "recipes/bio-spatial.yaml",
+      "probe": "probes/bio-spatial.py",
+      "runtime": "python",
+      "purpose": "Spatial transcriptomics, RNA velocity/trajectory, and multimodal factor analysis: Squidpy, SpatialData, scVelo, CellRank, Palantir, Muon, MOFA+",
+      "legacy_sources": []
+    },
+    "bio-phylo-micro": {
+      "tier": "omics",
+      "recipe": "recipes/bio-phylo-micro.yaml",
+      "probe": "probes/bio-phylo-micro.py",
+      "runtime": "python",
+      "purpose": "Microbiome, phylogenetics, genome assembly, and ncRNA covariance analysis: scikit-bio, BIOM, sourmash, VSEARCH, IQ-TREE, FastTree, ClipKIT, snp-dists, Kraken2, SPAdes, Infernal, tRNAscan-SE",
+      "legacy_sources": [
+        "microbial-tools",
+        "cli-phylogeny-20261029",
+        "cli-assembly-20261029",
+        "cli-variant-annotation-20261029"
+      ]
+    }
+  }
+}

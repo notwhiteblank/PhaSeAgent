@@ -1,0 +1,38 @@
+# Secrets & local environment files (never commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+**/.polymath/polymath.json
+**/.polymath/polymath.jsonc
+**/.polymath/polymath.jsonc.*
+
+# Large data, runtime caches, traces, and build outputs
+/resources/
+/dist/
+**/.phaseagent/traces/
+**/.phaseagent/state/
+**/.phaseagent/logs/
+**/.phaseagent/quarantine/
+/phaseagent/cli/trace_static/data.json
+/services/rag-local/.runtime/
+/services/research-tools/.venv/
+/services/research-tools/.cache/
+
+# Standard caches & dependencies
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+.turbo/
+polymath/packages/*/dist/
+polymath/artifacts/
+.venv/
+.DS_Store
+*.sqlite
+*.sqlite-journal
+*.log

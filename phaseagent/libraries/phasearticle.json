@@ -1,0 +1,9 @@
+{
+  "description": "PhaSeArticle 全量文献，复用已有 ChromaDB 分块、章节标注和向量",
+  "libraries": {
+    "phasearticle-paragraph": "../PhaSeAgent_storage/db/phase_separation_v1_migrated",
+    "phasearticle-semantic": "../PhaSeAgent_storage/db/phase_separation_v1_semantic_migrated"
+  },
+  "embedding_model": "Qwen3-VL-Embedding-2B",
+  "embedding_adapter": "qwen3vl-normalized-v1"
+}
